@@ -1,0 +1,129 @@
+judge,contra_w,partial_w,current,set,condition,core_score,rank
+B,0.0,0.5,False,final,LLM only,0.5935,4
+B,0.0,0.5,False,final,(3) RAG w/o Graph,0.5664,6
+B,0.0,0.5,False,final,(4) RAG w/ Graph,0.5799,5
+B,0.0,0.5,False,final,(5) v2-final,0.6795,2
+B,0.0,0.5,False,final,O1,0.6073,3
+B,0.0,0.5,False,final,O2,0.8049,1
+B,0.0,0.5,False,cases,LLM only,0.6694,1
+B,0.0,0.5,False,cases,(5) v2-final,0.3164,2
+B,0.0,0.0,False,final,LLM only,0.4872,6
+B,0.0,0.0,False,final,(3) RAG w/o Graph,0.4936,5
+B,0.0,0.0,False,final,(4) RAG w/ Graph,0.5241,4
+B,0.0,0.0,False,final,(5) v2-final,0.6323,2
+B,0.0,0.0,False,final,O1,0.5292,3
+B,0.0,0.0,False,final,O2,0.7615,1
+B,0.0,0.0,False,cases,LLM only,0.5956,1
+B,0.0,0.0,False,cases,(5) v2-final,0.2506,2
+B,-0.5,0.5,False,final,LLM only,0.5635,4
+B,-0.5,0.5,False,final,(3) RAG w/o Graph,0.5482,6
+B,-0.5,0.5,False,final,(4) RAG w/ Graph,0.559,5
+B,-0.5,0.5,False,final,(5) v2-final,0.6604,2
+B,-0.5,0.5,False,final,O1,0.596,3
+B,-0.5,0.5,False,final,O2,0.7901,1
+B,-0.5,0.5,False,cases,LLM only,0.6481,1
+B,-0.5,0.5,False,cases,(5) v2-final,0.2817,2
+B,-0.5,0.0,False,final,LLM only,0.4572,6
+B,-0.5,0.0,False,final,(3) RAG w/o Graph,0.4753,5
+B,-0.5,0.0,False,final,(4) RAG w/ Graph,0.5033,4
+B,-0.5,0.0,False,final,(5) v2-final,0.6132,2
+B,-0.5,0.0,False,final,O1,0.5179,3
+B,-0.5,0.0,False,final,O2,0.7467,1
+B,-0.5,0.0,False,cases,LLM only,0.5742,1
+B,-0.5,0.0,False,cases,(5) v2-final,0.2158,2
+B,-1.0,0.5,True,final,LLM only,0.5336,5
+B,-1.0,0.5,True,final,(3) RAG w/o Graph,0.5299,6
+B,-1.0,0.5,True,final,(4) RAG w/ Graph,0.5382,4
+B,-1.0,0.5,True,final,(5) v2-final,0.6413,2
+B,-1.0,0.5,True,final,O1,0.5847,3
+B,-1.0,0.5,True,final,O2,0.7753,1
+B,-1.0,0.5,True,cases,LLM only,0.6267,1
+B,-1.0,0.5,True,cases,(5) v2-final,0.2469,2
+B,-1.0,0.0,False,final,LLM only,0.4273,6
+B,-1.0,0.0,False,final,(3) RAG w/o Graph,0.4571,5
+B,-1.0,0.0,False,final,(4) RAG w/ Graph,0.4825,4
+B,-1.0,0.0,False,final,(5) v2-final,0.5941,2
+B,-1.0,0.0,False,final,O1,0.5066,3
+B,-1.0,0.0,False,final,O2,0.7319,1
+B,-1.0,0.0,False,cases,LLM only,0.5528,1
+B,-1.0,0.0,False,cases,(5) v2-final,0.1811,2
+B,-2.0,0.5,False,final,LLM only,0.4737,6
+B,-2.0,0.5,False,final,(3) RAG w/o Graph,0.4935,5
+B,-2.0,0.5,False,final,(4) RAG w/ Graph,0.4965,4
+B,-2.0,0.5,False,final,(5) v2-final,0.6031,2
+B,-2.0,0.5,False,final,O1,0.5622,3
+B,-2.0,0.5,False,final,O2,0.7458,1
+B,-2.0,0.5,False,cases,LLM only,0.5839,1
+B,-2.0,0.5,False,cases,(5) v2-final,0.1775,2
+B,-2.0,0.0,False,final,LLM only,0.3674,6
+B,-2.0,0.0,False,final,(3) RAG w/o Graph,0.4207,5
+B,-2.0,0.0,False,final,(4) RAG w/ Graph,0.4408,4
+B,-2.0,0.0,False,final,(5) v2-final,0.5559,2
+B,-2.0,0.0,False,final,O1,0.484,3
+B,-2.0,0.0,False,final,O2,0.7024,1
+B,-2.0,0.0,False,cases,LLM only,0.51,1
+B,-2.0,0.0,False,cases,(5) v2-final,0.1117,2
+C2,0.0,0.5,False,final,LLM only,0.6094,4
+C2,0.0,0.5,False,final,(3) RAG w/o Graph,0.5978,6
+C2,0.0,0.5,False,final,(4) RAG w/ Graph,0.6043,5
+C2,0.0,0.5,False,final,(5) v2-final,0.6909,2
+C2,0.0,0.5,False,final,O1,0.6597,3
+C2,0.0,0.5,False,final,O2,0.7903,1
+C2,0.0,0.5,False,cases,LLM only,0.6219,1
+C2,0.0,0.5,False,cases,(5) v2-final,0.37,2
+C2,0.0,0.0,False,final,LLM only,0.4243,5
+C2,0.0,0.0,False,final,(3) RAG w/o Graph,0.4203,6
+C2,0.0,0.0,False,final,(4) RAG w/ Graph,0.4366,4
+C2,0.0,0.0,False,final,(5) v2-final,0.5396,2
+C2,0.0,0.0,False,final,O1,0.4781,3
+C2,0.0,0.0,False,final,O2,0.6681,1
+C2,0.0,0.0,False,cases,LLM only,0.465,1
+C2,0.0,0.0,False,cases,(5) v2-final,0.2161,2
+C2,-0.5,0.5,False,final,LLM only,0.5655,6
+C2,-0.5,0.5,False,final,(3) RAG w/o Graph,0.5674,5
+C2,-0.5,0.5,False,final,(4) RAG w/ Graph,0.5817,4
+C2,-0.5,0.5,False,final,(5) v2-final,0.6566,2
+C2,-0.5,0.5,False,final,O1,0.6536,3
+C2,-0.5,0.5,False,final,O2,0.7694,1
+C2,-0.5,0.5,False,cases,LLM only,0.5811,1
+C2,-0.5,0.5,False,cases,(5) v2-final,0.2944,2
+C2,-0.5,0.0,False,final,LLM only,0.3805,6
+C2,-0.5,0.0,False,final,(3) RAG w/o Graph,0.3899,5
+C2,-0.5,0.0,False,final,(4) RAG w/ Graph,0.4141,4
+C2,-0.5,0.0,False,final,(5) v2-final,0.5053,2
+C2,-0.5,0.0,False,final,O1,0.472,3
+C2,-0.5,0.0,False,final,O2,0.6472,1
+C2,-0.5,0.0,False,cases,LLM only,0.4242,1
+C2,-0.5,0.0,False,cases,(5) v2-final,0.1406,2
+C2,-1.0,0.5,True,final,LLM only,0.5217,6
+C2,-1.0,0.5,True,final,(3) RAG w/o Graph,0.5371,5
+C2,-1.0,0.5,True,final,(4) RAG w/ Graph,0.5591,4
+C2,-1.0,0.5,True,final,(5) v2-final,0.6223,3
+C2,-1.0,0.5,True,final,O1,0.6476,2
+C2,-1.0,0.5,True,final,O2,0.7486,1
+C2,-1.0,0.5,True,cases,LLM only,0.5403,1
+C2,-1.0,0.5,True,cases,(5) v2-final,0.2189,2
+C2,-1.0,0.0,False,final,LLM only,0.3366,6
+C2,-1.0,0.0,False,final,(3) RAG w/o Graph,0.3595,5
+C2,-1.0,0.0,False,final,(4) RAG w/ Graph,0.3915,4
+C2,-1.0,0.0,False,final,(5) v2-final,0.471,2
+C2,-1.0,0.0,False,final,O1,0.466,3
+C2,-1.0,0.0,False,final,O2,0.6264,1
+C2,-1.0,0.0,False,cases,LLM only,0.3833,1
+C2,-1.0,0.0,False,cases,(5) v2-final,0.065,2
+C2,-2.0,0.5,False,final,LLM only,0.434,6
+C2,-2.0,0.5,False,final,(3) RAG w/o Graph,0.4763,5
+C2,-2.0,0.5,False,final,(4) RAG w/ Graph,0.514,4
+C2,-2.0,0.5,False,final,(5) v2-final,0.5537,3
+C2,-2.0,0.5,False,final,O1,0.6354,2
+C2,-2.0,0.5,False,final,O2,0.7069,1
+C2,-2.0,0.5,False,cases,LLM only,0.4586,1
+C2,-2.0,0.5,False,cases,(5) v2-final,0.0678,2
+C2,-2.0,0.0,False,final,LLM only,0.249,6
+C2,-2.0,0.0,False,final,(3) RAG w/o Graph,0.2988,5
+C2,-2.0,0.0,False,final,(4) RAG w/ Graph,0.3464,4
+C2,-2.0,0.0,False,final,(5) v2-final,0.4024,3
+C2,-2.0,0.0,False,final,O1,0.4538,2
+C2,-2.0,0.0,False,final,O2,0.5847,1
+C2,-2.0,0.0,False,cases,LLM only,0.3017,1
+C2,-2.0,0.0,False,cases,(5) v2-final,-0.0861,2

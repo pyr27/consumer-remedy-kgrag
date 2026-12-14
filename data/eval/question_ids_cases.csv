@@ -1,0 +1,31 @@
+﻿id,사례 URL,정답 근거 unit_id
+kcase_704,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003634071),
+kcase_702,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003652274),
+kcase_697,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003651739),
+kcase_694,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003651470),
+kcase_693,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003651350),
+kcase_692,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003651233),ecom-17-1-1
+kcase_690,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003478115),ecom-17-1 ecom-17-2-1 ecom-17-6
+kcase_688,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003635984),ecom-17-2-5
+kcase_687,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003635863),stdr-item-06-05-r03 stdr-item-06-05-r04 stdr-item-06-05-r05
+kcase_685,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003635690),ecom-17-1 enf-21
+kcase_684,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003635522),ecom-17-2-5
+kcase_683,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003635419),
+kcase_682,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003635393),
+kcase_671,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003828227),
+kcase_670,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003828014),inst-16-1
+kcase_669,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003827957),door-2-10 door-31
+kcase_667,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003636945),door-8-1-1
+kcase_661,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003481115),stdr-item-08-02-r01 stdr-item-08-02-r02 stdr-item-08-02-r03
+kcase_659,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003480941),stdr-item-11-02-r06
+kcase_654,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003480424),stdr-item-13-04-r08 stdr-item-13-04-r09 stdr-item-13-04-r10 stdr-item-13-04-r11 stdr-item-13-04-r12
+kcase_652,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003480284),stdr-item-09-05-r07
+kcase_645,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003478516),ecom-17-3
+kcase_644,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003478454),stdr-item-18-01-r06
+kcase_642,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003477683),
+kcase_641,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003477526),
+kcase_639,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003476824),
+kcase_638,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003476739),
+kcase_635,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003476465),
+kcase_634,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003406354),
+kcase_633,https://www.kca.go.kr/odr/cm/cm/boardsDtl.do (POST brdId=00000006&seq=1003406164),stdr-item-04-01-n02

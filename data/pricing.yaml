@@ -1,0 +1,88 @@
+# 모델 단가 (USD / 100만 토큰, 표준 등급). 확인 날짜와 출처를 함께 적는다. 바뀌면 새 항목을 덧붙이고 옛 항목은 지우지 않는다.
+# 채점기 v3 비용 계산(analyze/grade_v3*.py)은 이 파일을 읽는다.
+checked: 2026-11-28
+models:
+  gpt-4o:                       # 판정 A (기존 r2 채점과 같은 모델). 응답의 실제 스냅샷: gpt-4o-2024-08-06 (11-28 호출)
+    role: "judge_A"
+    input: 2.50
+    cached_input: 1.25
+    output: 10.00
+    thinking_billing: "해당 없음(추론 토큰 없음)"
+    cache: "자동. 11-28 실측 — 같은 앞부분 2,340토큰 호출에서 2번째부터 cached 2,176(128 단위 내림). 최소 길이는 문서에 gpt-4o 수치 없음"
+    usage_field: "usage.prompt_tokens_details.cached_tokens"
+    source: "https://developers.openai.com/api/docs/pricing , https://developers.openai.com/api/docs/guides/prompt-caching"
+  gemini-4-hydrogen:            # 판정 B (11-28 저자 확정)
+    role: "judge_B"
+    input: 1.50
+    cached_input: 0.075
+    output: 7.50
+    thinking_billing: "thinking 토큰을 출력 단가로 과금(가격표 '출력(thinking 토큰 포함)')"
+    thinking_level: low         # 허용값 low/medium/high/xhigh, 기본 high. 끄기·minimal은 Gemini 4에서 지원 안 함 → low가 최저. REST: generationConfig.thinkingConfig.thinkingLevel
+    cache: "암묵 캐시 기본 켜짐, 최소 4,096토큰(문서). 11-28 실측 — 앞부분 6,270토큰 호출 4회 중 3회 cached 약 4,220, 1회 미적용. 2,175토큰 호출은 미적용"
+    usage_field: "usageMetadata.cachedContentTokenCount"
+    data_use: "무료 등급 '제품 개선에 사용: 예', 유료 등급 '아니오'(가격표). 시범 실행(개발 10문항)만 무료 등급, 본 실행·최종 48 관련 자료는 유료 등급에서만"
+    source: "https://aistudio.google.com/docs/models/gemini-4-hydrogen , https://aistudio.google.com/docs/thinking , https://aistudio.google.com/docs/caching"
+  claude-sonnet-5-5:            # 생성 모델(최종 설정 v1), 변형 답안 작성
+    role: "generator"
+    input: 2.00
+    cache_write_5m: 2.50
+    cache_read: 0.10
+    output: 10.00
+    thinking_billing: "가격 페이지에 명시 없음. API usage의 output_tokens에 포함되어 출력 단가로 계산해 왔음(effort high)"
+    source: "https://platform.claude.com/docs/en/about-claude/pricing"
+  claude-opus-5-5:              # 요점표 초안 작성(판정·생성 모델 아님)
+    role: "points_draft"
+    input: 4.00
+    cache_write_5m: 5.00
+    cache_read: 0.20
+    output: 20.00
+    thinking_billing: "위와 같음"
+    source: "https://platform.claude.com/docs/en/about-claude/pricing"
+  gpt-4o-mini:                  # 범위 판별·라우팅·질의 재작성·품목 판별·검증기(verify_llm) — 12-02 추가(확인 2026-12-02)
+    role: "router_scope_verifier"
+    input: 0.15
+    cached_input: 0.075
+    output: 0.60
+    batch: "입력 0.075 / 출력 0.30 (gpt-4o는 1.25 / 5.00)"
+    source: "https://developers.openai.com/api/docs/pricing (2026-12-02 확인)"
+  text-embedding-3-small:       # 질문 임베딩(매 질문 1회)·단위 임베딩(적재 때, 캐시) — 12-02 추가
+    role: "embedding"
+    input: 0.02
+    output: 0.0
+    source: "https://developers.openai.com/api/docs/pricing (2026-12-02 확인, Batch 가격 없음)"
+  gemini-4-hydrogen-batch:      # 판정 B의 Batch 경로(analyze/rescore_v3_batch.py, 12-04 구현). 표준의 50%
+    role: "judge_B_batch"
+    input: 0.75
+    cached_input: 0.0375
+    output: 3.75
+    thinking_billing: "thinking 토큰을 출력 단가로 과금(표준과 같음)"
+    thinking_level: low         # Batch 요청마다 generationConfig.thinkingConfig.thinkingLevel 지정 — 12-04 실제 호출로 확인(thoughtsTokenCount가 응답에 옴)
+    turnaround: "문서: 목표 24시간(대개 훨씬 빠름), 48시간 넘게 대기·실행이면 만료. 12-04 실측: 2건 125초"
+    limits: "인라인 요청 전체 20MB 미만, 입력 파일 2GB. generateContent만 지원"
+    source: "https://aistudio.google.com/docs/batch-api , /docs/pricing , /docs/models/gemini-4-hydrogen (2026-12-04 확인: 모델 표의 Batch API '지원', 'Batch API (50% cost reduction)')"
+  claude-haiku-5-5:             # 되묻기 고르기 단계(12-03 저자 결정: 추론 끔). 프롬프트 10만 토큰 이하 단가
+    role: "clarify_select"
+    input: 0.10
+    cache_write_5m: 0.125
+    cache_read: 0.01
+    output: 0.50
+    over_100k_prompt: "입력 0.50 / 출력 2.50 (프롬프트가 10만 토큰을 넘는 요청 — 고르기 호출은 약 1,600토큰이라 해당 없음)"
+    thinking_billing: "추론은 기본 켜짐(effort 기본 medium) — 고르기 호출은 thinking disabled로 부른다"
+    source: "https://platform.claude.com/docs/en/about-claude/pricing (2026-12-03 확인 — 가격 페이지 표와 일치)"
+  claude-opus-5-5-batch:        # 판정 후보 C2의 Batch 경로(analyze/judge_batch_anthropic.py, 12-04). 표준의 50%
+    role: "judge_C2_batch"
+    input: 2.00
+    cache_write_5m: 2.50
+    cache_read: 0.10
+    output: 10.00
+    source: "https://platform.claude.com/docs/en/about-claude/pricing (Batch 50%)"
+  claude-haiku-5-5-batch:
+    role: "judge_C1_batch"
+    input: 0.05
+    cache_write_5m: 0.0625
+    cache_read: 0.005
+    output: 0.25
+    source: "위와 같음"
+notes:
+  - "가격 페이지에는 표시 이름(Claude Sonnet 5.5 등)만 있고 API ID는 없다. ID 대응은 저자·기존 실행 기록 기준."
+  - "Anthropic 4.7+ 토크나이저는 같은 글에 토큰이 약 30% 더 나온다고 페이지에 적혀 있다."

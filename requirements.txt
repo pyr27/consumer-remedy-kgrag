@@ -1,0 +1,21 @@
+# 필수 (키 없이 파이프라인 검증까지 가능)
+numpy>=1.24
+scikit-learn>=1.3
+scipy==1.16.3           # 분석: 스피어만 상관(paper_analysis·judge_compare_b_c2)
+pyyaml==6.0.3           # 단가표 data/pricing.yaml 읽기
+
+# 실제 측정용 — 둘 중 하나 이상 선택
+openai>=1.40            # --embedder openai --llm openai
+anthropic>=0.34         # --llm anthropic
+
+# 로컬 임베딩을 쓸 경우에만 (torch 포함, 용량 큼)
+# sentence-transformers>=3.0
+
+# 법령 별표 수집(fetch_law_annex.py)의 줄 이음 띄어쓰기 복원, 검색 실패 분석의 형태소 BM25
+# kiwipiepy>=0.18
+
+# 지식그래프 (본 개발)
+neo4j>=5.20
+python-dotenv>=1.0
+langgraph>=1.0          # pipeline/ 검증 루프 (11-21, 1.2.24로 확인)
+chainlit>=2.12

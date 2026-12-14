@@ -1,0 +1,9 @@
+.env
+__pycache__/
+raw/
+results/*
+!results/paper/
+data/embedding_cache.jsonl
+data/v2/
+.files/
+*.zip
